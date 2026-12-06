@@ -1,6 +1,6 @@
 {
   "goal": "Win new customers",
-  "goalType": "sales",
+  "goalType": "pipeline",
   "baselineStart": "2026-12-06",
   "sample": false,
   "target": 100000,
@@ -13,27 +13,33 @@
     "voice": [],
     "tools": [
       {
-        "name": "Store",
-        "examples": "Shopify",
-        "measures": "Orders and revenue net of refunds, the billed result",
+        "name": "CRM",
+        "examples": "HubSpot, Attio, Salesforce",
+        "measures": "Leads accepted by sales, deal value, the billed meetings",
+        "connected": false
+      },
+      {
+        "name": "Booking tool",
+        "examples": "Calendly, Chili Piper",
+        "measures": "Meetings booked, held and no-shows",
+        "connected": false
+      },
+      {
+        "name": "Call recorder",
+        "examples": "Granola, Gong",
+        "measures": "Proof meetings were held, qualification, objections",
+        "connected": false
+      },
+      {
+        "name": "Outreach platform",
+        "examples": "Email and LinkedIn sequencer",
+        "measures": "Messages sent, reply rate by creative",
         "connected": false
       },
       {
         "name": "Web analytics",
-        "examples": "GA4 ecommerce events, UTMs",
-        "measures": "Click-through, add-to-cart, checkout steps",
-        "connected": false
-      },
-      {
-        "name": "Email and SMS",
-        "examples": "Klaviyo, Postscript",
-        "measures": "Flow revenue and recovered carts",
-        "connected": false
-      },
-      {
-        "name": "Ad tracking",
-        "examples": "Meta pixel + Conversions API",
-        "measures": "Which channel and creative drove each order",
+        "examples": "GA4 with conversion events, UTMs",
+        "measures": "Landing page visits and conversion",
         "connected": false
       }
     ]
@@ -47,7 +53,6 @@
       "kind": "run",
       "fee": 0,
       "weeks": 0,
-      "outcome": "revenue",
       "baseline": 0,
       "results": [],
       "unitPrice": 0,
@@ -120,6 +125,6 @@
       "hoursUsed": 0
     }
   ],
-  "updatedAt": "2026-12-06T18:38:06.770Z",
+  "updatedAt": "2026-12-06T19:25:12.434Z",
   "updatedBy": "chris@super-conscious.studio"
 }
