@@ -1,7 +1,7 @@
 {
   "goal": "Win new customers",
   "goalType": "pipeline",
-  "baselineStart": "2026-12-06",
+  "baselineStart": "2026-12-07",
   "sample": false,
   "target": 50,
   "story": {
@@ -139,6 +139,6 @@
       "hoursUsed": 0
     }
   ],
-  "updatedAt": "2026-12-06T19:27:10.980Z",
+  "updatedAt": "2026-12-06T19:27:17.833Z",
   "updatedBy": "chris@super-conscious.studio"
 }
