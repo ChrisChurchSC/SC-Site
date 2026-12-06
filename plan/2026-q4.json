@@ -47,6 +47,20 @@
   "studioHours": 0,
   "work": [
     {
+      "system": "retail-launch",
+      "name": "",
+      "phase": "go",
+      "kind": "build",
+      "fee": 0,
+      "weeks": 0,
+      "outcome": "meeting",
+      "baseline": 0,
+      "results": [],
+      "unitPrice": 0,
+      "hoursPlanned": 0,
+      "hoursUsed": 0
+    },
+    {
       "system": "websites-ecommerce",
       "name": "",
       "phase": "ready",
@@ -125,6 +139,6 @@
       "hoursUsed": 0
     }
   ],
-  "updatedAt": "2026-12-06T19:26:11.583Z",
+  "updatedAt": "2026-12-06T19:26:47.751Z",
   "updatedBy": "chris@super-conscious.studio"
 }
