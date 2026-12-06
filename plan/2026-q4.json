@@ -3,7 +3,7 @@
   "goalType": "pipeline",
   "baselineStart": "2026-12-06",
   "sample": false,
-  "target": 100000,
+  "target": 50,
   "story": {
     "side": [],
     "creative": [],
@@ -125,6 +125,6 @@
       "hoursUsed": 0
     }
   ],
-  "updatedAt": "2026-12-06T19:26:00.513Z",
+  "updatedAt": "2026-12-06T19:26:11.583Z",
   "updatedBy": "chris@super-conscious.studio"
 }
