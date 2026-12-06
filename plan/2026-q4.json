@@ -2,7 +2,7 @@
   "goal": "Win new customers",
   "goalType": "sales",
   "sample": false,
-  "target": 0,
+  "target": 100000,
   "story": {
     "side": [],
     "creative": [],
@@ -39,6 +39,6 @@
   },
   "studioHours": 0,
   "work": [],
-  "updatedAt": "2026-12-06T18:36:52.258Z",
+  "updatedAt": "2026-12-06T18:37:06.621Z",
   "updatedBy": "chris@super-conscious.studio"
 }
