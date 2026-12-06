@@ -16,31 +16,31 @@
         "name": "CRM",
         "examples": "HubSpot, Attio, Salesforce",
         "measures": "Leads accepted by sales, deal value, the billed meetings",
-        "connected": false
+        "connected": true
       },
       {
         "name": "Booking tool",
         "examples": "Calendly, Chili Piper",
         "measures": "Meetings booked, held and no-shows",
-        "connected": false
+        "connected": true
       },
       {
         "name": "Call recorder",
         "examples": "Granola, Gong",
         "measures": "Proof meetings were held, qualification, objections",
-        "connected": false
+        "connected": true
       },
       {
         "name": "Outreach platform",
         "examples": "Email and LinkedIn sequencer",
         "measures": "Messages sent, reply rate by creative",
-        "connected": false
+        "connected": true
       },
       {
         "name": "Web analytics",
         "examples": "GA4 with conversion events, UTMs",
         "measures": "Landing page visits and conversion",
-        "connected": false
+        "connected": true
       }
     ]
   },
@@ -125,6 +125,6 @@
       "hoursUsed": 0
     }
   ],
-  "updatedAt": "2026-12-06T19:25:12.434Z",
+  "updatedAt": "2026-12-06T19:26:00.513Z",
   "updatedBy": "chris@super-conscious.studio"
 }
