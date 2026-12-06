@@ -1,6 +1,6 @@
 {
   "goal": "Win new customers",
-  "goalType": "sales",
+  "goalType": "paid",
   "sample": false,
   "target": 0,
   "story": {
@@ -12,33 +12,33 @@
     "voice": [],
     "tools": [
       {
+        "name": "Ad platforms",
+        "examples": "Meta, Google, TikTok",
+        "measures": "Spend, thumb-stop and click-through by ad",
+        "connected": false
+      },
+      {
+        "name": "Conversions API",
+        "examples": "Server-side tracking",
+        "measures": "Purchases reported back to platforms accurately",
+        "connected": false
+      },
+      {
         "name": "Store",
         "examples": "Shopify",
-        "measures": "Orders and revenue net of refunds, the billed result",
+        "measures": "Purchases and revenue, the source of truth",
         "connected": false
       },
       {
         "name": "Web analytics",
-        "examples": "GA4 ecommerce events, UTMs",
-        "measures": "Click-through, add-to-cart, checkout steps",
-        "connected": false
-      },
-      {
-        "name": "Email and SMS",
-        "examples": "Klaviyo, Postscript",
-        "measures": "Flow revenue and recovered carts",
-        "connected": false
-      },
-      {
-        "name": "Ad tracking",
-        "examples": "Meta pixel + Conversions API",
-        "measures": "Which channel and creative drove each order",
+        "examples": "GA4, UTMs",
+        "measures": "Cross-check of platform-reported results",
         "connected": false
       }
     ]
   },
   "studioHours": 0,
   "work": [],
-  "updatedAt": "2026-12-06T18:36:06.897Z",
+  "updatedAt": "2026-12-06T18:36:39.670Z",
   "updatedBy": "chris@super-conscious.studio"
 }
