@@ -1,6 +1,6 @@
 {
-  "goal": "Grow your audience",
-  "goalType": "followers",
+  "goal": "Win new customers",
+  "goalType": "sales",
   "baselineStart": "2026-12-07",
   "sample": false,
   "target": 100,
@@ -14,21 +14,27 @@
     "voice": [],
     "tools": [
       {
-        "name": "Social platforms",
-        "examples": "LinkedIn, Instagram, TikTok analytics",
-        "measures": "New followers and who engaged in 30 days, the billed result",
+        "name": "Store",
+        "examples": "Shopify",
+        "measures": "Orders and revenue net of refunds, the billed result",
         "connected": false
       },
       {
-        "name": "Social scheduler",
-        "examples": "Buffer, Sprout",
-        "measures": "Posts, reach and engagement by post",
+        "name": "Web analytics",
+        "examples": "GA4 ecommerce events, UTMs",
+        "measures": "Click-through, add-to-cart, checkout steps",
         "connected": false
       },
       {
-        "name": "Link tracking",
-        "examples": "UTMs + GA4",
-        "measures": "Visits from social to your site",
+        "name": "Email and SMS",
+        "examples": "Klaviyo, Postscript",
+        "measures": "Flow revenue and recovered carts",
+        "connected": false
+      },
+      {
+        "name": "Ad tracking",
+        "examples": "Meta pixel + Conversions API",
+        "measures": "Which channel and creative drove each order",
         "connected": false
       }
     ]
@@ -81,7 +87,6 @@
       "kind": "run",
       "fee": 0,
       "weeks": 0,
-      "outcome": "follower",
       "baseline": 0,
       "results": [],
       "unitPrice": 0,
@@ -128,6 +133,6 @@
       "hoursUsed": 0
     }
   ],
-  "updatedAt": "2026-12-07T03:46:43.222Z",
+  "updatedAt": "2026-12-07T03:47:35.256Z",
   "updatedBy": "chris@super-conscious.studio"
 }
