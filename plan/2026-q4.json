@@ -3,7 +3,7 @@
   "goalType": "followers",
   "baselineStart": "2026-12-07",
   "sample": false,
-  "target": 50,
+  "target": 100,
   "story": {
     "side": [],
     "creative": [],
@@ -127,6 +127,6 @@
       "hoursUsed": 0
     }
   ],
-  "updatedAt": "2026-12-07T03:38:47.006Z",
+  "updatedAt": "2026-12-07T03:38:52.175Z",
   "updatedBy": "chris@super-conscious.studio"
 }
