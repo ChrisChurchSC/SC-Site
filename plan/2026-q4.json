@@ -1,6 +1,6 @@
 {
-  "goal": "Win new customers",
-  "goalType": "pipeline",
+  "goal": "Grow your audience",
+  "goalType": "audience",
   "baselineStart": "2026-12-07",
   "sample": false,
   "target": 50,
@@ -9,38 +9,33 @@
     "creative": [],
     "chain": [],
     "changes": [],
+    "funnel": [],
     "voiceSource": "",
     "voice": [],
     "tools": [
       {
-        "name": "CRM",
-        "examples": "HubSpot, Attio, Salesforce",
-        "measures": "Leads accepted by sales, deal value, the billed meetings",
-        "connected": true
+        "name": "YouTube Studio",
+        "examples": "YouTube Analytics API",
+        "measures": "Net subscribers and watch time, the billed results",
+        "connected": false
       },
       {
-        "name": "Booking tool",
-        "examples": "Calendly, Chili Piper",
-        "measures": "Meetings booked, held and no-shows",
-        "connected": true
+        "name": "Email platform",
+        "examples": "Beehiiv, Klaviyo",
+        "measures": "Engaged subscribers who open or click",
+        "connected": false
       },
       {
-        "name": "Call recorder",
-        "examples": "Granola, Gong",
-        "measures": "Proof meetings were held, qualification, objections",
-        "connected": true
+        "name": "Link tracking",
+        "examples": "UTMs + GA4",
+        "measures": "Visits from video to your site",
+        "connected": false
       },
       {
-        "name": "Outreach platform",
-        "examples": "Email and LinkedIn sequencer",
-        "measures": "Messages sent, reply rate by creative",
-        "connected": true
-      },
-      {
-        "name": "Web analytics",
-        "examples": "GA4 with conversion events, UTMs",
-        "measures": "Landing page visits and conversion",
-        "connected": true
+        "name": "Forms or CRM",
+        "examples": "Typeform, HubSpot",
+        "measures": "Program sign-ups from video",
+        "connected": false
       }
     ]
   },
@@ -53,7 +48,6 @@
       "kind": "run",
       "fee": 0,
       "weeks": 0,
-      "outcome": "meeting",
       "baseline": 0,
       "results": [],
       "unitPrice": 0,
@@ -74,7 +68,7 @@
       "hoursUsed": 0
     },
     {
-      "system": "packaging",
+      "system": "sales-enablement",
       "name": "",
       "phase": "ready",
       "kind": "run",
@@ -139,6 +133,6 @@
       "hoursUsed": 0
     }
   ],
-  "updatedAt": "2026-12-06T19:27:17.833Z",
+  "updatedAt": "2026-12-07T03:31:22.508Z",
   "updatedBy": "chris@super-conscious.studio"
 }
