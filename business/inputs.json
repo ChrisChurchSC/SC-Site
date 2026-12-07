@@ -2,7 +2,71 @@
   "asOf": "2026-12-07",
   "model": "b2c",
   "industry": "food",
-  "products": [],
+  "adSpend": 1500,
+  "products": [
+    {
+      "name": "Big Orange 2025",
+      "price": 25
+    },
+    {
+      "name": "Big Juicy 2025",
+      "price": 25
+    },
+    {
+      "name": "Big Crispy 2025",
+      "price": 25
+    },
+    {
+      "name": "Al Fresco 2025",
+      "price": 25
+    },
+    {
+      "name": "Riviera 2025",
+      "price": 25
+    },
+    {
+      "name": "Marinara 2025",
+      "price": 25
+    },
+    {
+      "name": "Club Music 2025",
+      "price": 25
+    },
+    {
+      "name": "Purpolator 2025",
+      "price": 25
+    },
+    {
+      "name": "Tastes Just Like Heaven 2025",
+      "price": 25
+    },
+    {
+      "name": "Wonderwerk x Winyl Club Sparkling Wine",
+      "price": 25
+    },
+    {
+      "name": "\"Best Of\" Gift Box",
+      "price": 75
+    },
+    {
+      "name": "\"Big Series\" Gift Box (sold out)",
+      "price": 75
+    }
+  ],
   "cancelReasons": [],
-  "measuring": []
+  "measuring": [
+    "revenue",
+    "orders",
+    "newCustomers",
+    "lastYearRevenue",
+    "shippingPerOrder",
+    "discountRate",
+    "returnRate",
+    "retailDoors",
+    "unitsPerStoreWeek",
+    "wholesalePrice",
+    "repeatRate",
+    "daysBetween",
+    "products"
+  ]
 }
