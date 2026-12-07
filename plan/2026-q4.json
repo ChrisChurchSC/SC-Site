@@ -1,6 +1,6 @@
 {
   "goal": "Grow your audience",
-  "goalType": "audience",
+  "goalType": "followers",
   "baselineStart": "2026-12-07",
   "sample": false,
   "target": 50,
@@ -14,27 +14,21 @@
     "voice": [],
     "tools": [
       {
-        "name": "YouTube Studio",
-        "examples": "YouTube Analytics API",
-        "measures": "Net subscribers and watch time, the billed results",
+        "name": "Social platforms",
+        "examples": "LinkedIn, Instagram, TikTok analytics",
+        "measures": "New followers and who engaged in 30 days, the billed result",
         "connected": false
       },
       {
-        "name": "Email platform",
-        "examples": "Beehiiv, Klaviyo",
-        "measures": "Engaged subscribers who open or click",
+        "name": "Social scheduler",
+        "examples": "Buffer, Sprout",
+        "measures": "Posts, reach and engagement by post",
         "connected": false
       },
       {
         "name": "Link tracking",
         "examples": "UTMs + GA4",
-        "measures": "Visits from video to your site",
-        "connected": false
-      },
-      {
-        "name": "Forms or CRM",
-        "examples": "Typeform, HubSpot",
-        "measures": "Program sign-ups from video",
+        "measures": "Visits from social to your site",
         "connected": false
       }
     ]
@@ -133,6 +127,6 @@
       "hoursUsed": 0
     }
   ],
-  "updatedAt": "2026-12-07T03:31:22.508Z",
+  "updatedAt": "2026-12-07T03:35:51.345Z",
   "updatedBy": "chris@super-conscious.studio"
 }
