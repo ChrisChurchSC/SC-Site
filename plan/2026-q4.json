@@ -3,7 +3,7 @@
   "goalType": "sales",
   "baselineStart": "2026-12-07",
   "sample": false,
-  "target": 100,
+  "target": 10000,
   "story": {
     "side": [],
     "creative": [],
@@ -133,6 +133,6 @@
       "hoursUsed": 0
     }
   ],
-  "updatedAt": "2026-12-07T03:47:54.972Z",
+  "updatedAt": "2026-12-07T03:47:59.549Z",
   "updatedBy": "chris@super-conscious.studio"
 }
