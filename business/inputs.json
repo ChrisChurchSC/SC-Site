@@ -1,6 +1,7 @@
 {
   "asOf": "2026-12-07",
   "model": "b2c",
+  "industry": "food",
   "products": [],
   "cancelReasons": [],
   "measuring": []
